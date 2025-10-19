@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>In thông tin</title>
+    <style>
+        @media print {
+            body {
+                margin-top: 5px;
+                width: 380.16px;
+            }
+        }
+
+        * {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .print-qrcode {
+            width: 95px;
+            height: 30px;
+        }
+
+        .product-code {
+            font-size: 7px;
+            width: 95px;
+        }
+
+        .lot {
+            width: 95px;
+            font-size: 7px;
+        }
+
+        table {
+            text-align: center;
+            font-size: 50%;
+        }
+    </style>
+    <script type="text/javascript" src="jquery.min.js"></script>
+    <script type="text/javascript" src="qrcode.js"></script>
+</head>
+
+<body style='width:380.16px;'>
+    <table>
+        <tr>
+            <td class='product-code'><span class="print-product-code"></span></td>
+            <td class='product-code'><span class="print-product-code"></span></td>
+            <td class='product-code'><span class="print-product-code"></span></td>
+            <td class='product-code'><span class="print-product-code"></span></td>
+        </tr>
+        <tr>
+            <td>
+                <svg class="print-qrcode" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                    <g class="qrcode" />
+                </svg>
+            </td>
+            <td>
+                <svg class="print-qrcode" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                    <g class="qrcode" />
+                </svg>
+            </td>
+            <td>
+                <svg class="print-qrcode" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                    <g class="qrcode" />
+                </svg>
+            </td>
+            <td>
+                <svg class="print-qrcode" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                    <g class="qrcode" />
+                </svg>
+            </td>
+        </tr>
+        <tr>
+            <td class='lot'><span class="print-lot-code"></span></td>
+            <td class='lot'><span class="print-lot-code"></span></td>
+            <td class='lot'><span class="print-lot-code"></span></td>
+            <td class='lot'><span class="print-lot-code"></span></td>
+        </tr>
+    </table>
+    <script src="print.js"></script>
+</body>
+
+</html>
